@@ -15,22 +15,22 @@ The project compares Tesco, Sainsbury's and Morrisons using Trustpilot reviews p
 ```text
 01_data/
 ├── 01_raw/
-│   ├── TESCO DATA(1).csv
-│   ├── SAINSBURY DATA(1).csv
-│   └── MORRISONS DATA(1).csv
+│   ├── TESCO DATA.csv
+│   ├── SAINSBURY DATA.csv
+│   └── MORRISONS DATA.csv
 ├── 02_intermediate/
-│   ├── COMBINED DATASET FINAL(1).csv
-│   └── PREPROCESSED DATASET FINAL(1).csv
+│   ├── COMBINED DATASET FINAL.csv
+│   └── PREPROCESSED DATASET FINAL.csv
 ├── 03_final/
 │   └── FINAL SAMPLE 600.csv
 └── 04_manual_validation/
-    ├── MANUAL_VALIDATION_180_BLINDED(3).csv
-    └── MANUAL_VALIDATION_KEY_DO_NOT_SHOW_CODERS(3).csv
+    ├── MANUAL_VALIDATION_180_BLINDED.csv
+    └── MANUAL_VALIDATION_KEY_DO_NOT_SHOW_CODERS.csv
 
 02_notebooks/
-├── TRUSTPILOT_DATA_SCRAPING_CODE.(1).ipynb
-├── DATA_PREPROCESSING_NOTEBOOK_FINAL(2).ipynb
-└── ANALYSIS_DISSERTATION(2).ipynb
+├── TRUSTPILOT_DATA_SCRAPING_CODE..ipynb
+├── DATA_PREPROCESSING_NOTEBOOK_FINAL.ipynb
+└── ANALYSIS_DISSERTATION.ipynb
 
 03_documentation/
 └── DATA_DICTIONARY.md
@@ -47,7 +47,7 @@ The three retailer-level datasets contain 18,736 raw reviews in total:
 - Tesco: 2,643
 - Morrisons: 1,802
 
-After date filtering and data cleaning, `PREPROCESSED DATASET FINAL(1).csv` contains 17,094 usable reviews.
+After date filtering and data cleaning, `PREPROCESSED DATASET FINAL.csv` contains 17,094 usable reviews.
 
 A balanced stratified sample with random seed 42 produced `FINAL SAMPLE 600.csv`, containing:
 
@@ -58,19 +58,19 @@ A balanced stratified sample with random seed 42 produced `FINAL SAMPLE 600.csv`
 
 ## Manual validation
 
-`MANUAL_VALIDATION_180_BLINDED(3).csv` contains the 180-review blinded human-coding sample.
+`MANUAL_VALIDATION_180_BLINDED.csv` contains the 180-review blinded human-coding sample.
 
-`MANUAL_VALIDATION_KEY_DO_NOT_SHOW_CODERS(3).csv` contains the corresponding validation key with retailer, season, rating and VADER information withheld from the coders during classification.
+`MANUAL_VALIDATION_KEY_DO_NOT_SHOW_CODERS.csv` contains the corresponding validation key with retailer, season, rating and VADER information withheld from the coders during classification.
 
 ## Notebooks
 
-### `TRUSTPILOT_DATA_SCRAPING_CODE.(1).ipynb`
+### `TRUSTPILOT_DATA_SCRAPING_CODE.ipynb`
 Documents the Selenium, BeautifulSoup and Pandas data-collection workflow.
 
-### `DATA_PREPROCESSING_NOTEBOOK_FINAL(2).ipynb`
+### `DATA_PREPROCESSING_NOTEBOOK_FINAL.ipynb`
 Combines the retailer datasets, cleans the review data, applies the study-period filter, assigns seasons and produces the balanced final sample.
 
-### `ANALYSIS_DISSERTATION(2).ipynb`
+### `ANALYSIS_DISSERTATION.ipynb`
 Contains the final dissertation analysis, including VADER sentiment analysis, manual validation, descriptive statistics, two-way ANOVA, Holm-adjusted comparisons, ordinal logistic regression, Spearman correlation, diagnostics and robustness checks.
 
 ## Running the notebooks
